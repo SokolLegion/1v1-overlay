@@ -825,22 +825,13 @@
 			}
 
 
-            // — set name (always “Sokół” for player 1) and prepend icon only for Sokół —
+            // — set name (always "Jiinska" for player 1) —
 			const displayName = teamId === 'team1'
-			  ? 'Sokół'
+			  ? 'Jiinska'
 			  : (player.name || 'Unknown Player');
 
 			// clear old content
 			nameEl.innerHTML = '';
-
-			// only for Sokół, add your bird icon to the left
-			if (teamId === 'team1') {
-			  const icon = document.createElement('img');
-			  icon.src = 'img/sokol-icon.png';
-			  icon.alt = 'Sokół';
-			  icon.classList.add('name-icon');
-			  nameEl.appendChild(icon);
-			}
 
 			// text node for the display name
 			nameEl.appendChild(document.createTextNode(displayName));

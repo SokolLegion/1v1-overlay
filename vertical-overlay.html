@@ -668,17 +668,9 @@
                 colorBarEl.style.backgroundColor = barColor || '#fff';
             }
 
-            // Name with icon for team1 (Sokół)
-            const displayName = teamId === 'team1' ? 'Sokół' : (player.name || 'Unknown Player');
+            // Name for team1 (Jiinska)
+            const displayName = teamId === 'team1' ? 'Jiinska' : (player.name || 'Unknown Player');
             nameEl.innerHTML = '';
-
-            if (teamId === 'team1') {
-                const icon = document.createElement('img');
-                icon.src = 'img/sokol-icon.png';
-                icon.alt = 'Sokół';
-                icon.classList.add('name-icon');
-                nameEl.appendChild(icon);
-            }
 
             nameEl.appendChild(document.createTextNode(displayName));
             
